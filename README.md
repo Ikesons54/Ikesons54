@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Ikesons54
-- 👀 I’m interested in Hacks 
-- 🌱 I’m currently learning 
+- 👋 Hi, I’m FrameWorks x+ ( FWXplus )
+- 👀 I’m interested in Hacks, innovation, LLM, WebApp, Mobile App etc
+- 🌱 I’m currently learning
 - 💞️ I’m looking to collaborate on Web development 
 - 📫 How to reach me telegram ikesons
 
