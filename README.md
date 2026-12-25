@@ -4,12 +4,17 @@ I'm Isaac, the founder of [FWXplus](https://fwxplus.com). We build websites, onl
 
 ### Open one and try it
 
-| | | |
-|---|---|---|
-| <img src="assets/nursedose-gh.svg" width="44" alt="NurseDose GH logo"> | **[NurseDose GH](https://nursedose-gh.vercel.app/)** | Drug calculations, one step at a time, for nursing and pharmacy students in Ghana. Works offline. In beta. |
-| <img src="assets/fwxshortcuts.svg" width="44" alt="FWXshortcuts logo"> | **[FWXshortcuts](https://fwxshortcuts.xyz.ci)** | Six free iPhone shortcuts, from logging an expense to turning photos into a PDF. |
-| <img src="assets/halakha.svg" width="44" alt="Halakha logo"> | **[Halakha](https://ikesons54.github.io/Halakha/)** | Study Scripture with its Hebrew roots, history and connections beside it. |
-| <img src="assets/perfume-store.svg" width="44" alt="FWXplus Perfume Store logo"> | **[Perfume Store](https://fwx-template-perfume.vercel.app/)** | A shop website we set up for perfume sellers, shown here with a sample shop. Orders go to WhatsApp or email. |
+<p><img align="left" src="assets/nursedose-gh.svg" width="52" alt="NurseDose GH logo"><b><a href="https://nursedose-gh.vercel.app/">NurseDose GH</a></b><br>Drug calculations, one step at a time, for nursing and pharmacy students in Ghana. Works offline. In beta.</p>
+<br clear="left">
+
+<p><img align="left" src="assets/fwxshortcuts.svg" width="52" alt="FWXshortcuts logo"><b><a href="https://fwxshortcuts.xyz.ci">FWXshortcuts</a></b><br>Six free iPhone shortcuts, from logging an expense to turning photos into a PDF.</p>
+<br clear="left">
+
+<p><img align="left" src="assets/halakha.svg" width="52" alt="Halakha logo"><b><a href="https://ikesons54.github.io/Halakha/">Halakha</a></b><br>Study Scripture with its Hebrew roots, history and connections beside it.</p>
+<br clear="left">
+
+<p><img align="left" src="assets/perfume-store.svg" width="52" alt="FWXplus Perfume Store logo"><b><a href="https://fwx-template-perfume.vercel.app/">Perfume Store</a></b><br>A shop website we set up for perfume sellers, shown here with a sample shop. Orders go to WhatsApp or email.</p>
+<br clear="left">
 
 Our client work and the rest of our products are on [fwxplus.com](https://fwxplus.com/ventures).
 
