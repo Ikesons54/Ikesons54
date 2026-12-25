@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Halakha">
+<title>Halakha</title>
+<rect x="8" y="8" width="496" height="496" rx="112" fill="#263A32"/>
+<rect x="8" y="8" width="496" height="496" rx="112" fill="none" stroke="#B39452" stroke-opacity=".6" stroke-width="12"/>
+<g fill="#E8DDC8">
+<path d="M136 140 H356 Q384 140 384 168 V384 H340 V188 H140 Q128 188 128 176 V150 Q128 140 136 140 Z"/>
+<path d="M150 252 H194 V384 H150 Z"/>
+</g>
+</svg>
