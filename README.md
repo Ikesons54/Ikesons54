@@ -1,10 +1,27 @@
-- 👋 Hi, I’m FrameWorks x+ ( FWXplus )
-- 👀 I’m interested in Hacks, innovation, LLM, WebApp, Mobile App etc
-- 🌱 I’m currently learning
-- 💞️ I’m looking to collaborate on Web development 
-- 📫 How to reach me fwxplus@gmail.com
+<a href="https://fwxplus.com"><img src="assets/banner.svg" alt="Isaac Offei Asante, founder of FWXplus. We plan, design and build apps and websites." width="100%"></a>
 
-<!---
-Ikesons54/Ikesons54 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm Isaac, the founder of [FWXplus](https://fwxplus.com). We build websites, online shops, booking systems and apps for people and businesses in Ghana and the UAE.
+
+### Open one and try it
+
+<p><img align="left" src="assets/nursedose-gh.svg" width="52" alt="NurseDose GH logo"><b><a href="https://nursedose-gh.vercel.app/">NurseDose GH</a></b><br>Drug calculations, one step at a time, for nursing and pharmacy students in Ghana. Works offline. In beta.</p>
+<br clear="left">
+
+<p><img align="left" src="assets/fwxshortcuts.svg" width="52" alt="FWXshortcuts logo"><b><a href="https://fwxshortcuts.xyz.ci">FWXshortcuts</a></b><br>Six free iPhone shortcuts, from logging an expense to turning photos into a PDF.</p>
+<br clear="left">
+
+<p><img align="left" src="assets/halakha.svg" width="52" alt="Halakha logo"><b><a href="https://ikesons54.github.io/Halakha/">Halakha</a></b><br>Study Scripture with its Hebrew roots, history and connections beside it.</p>
+<br clear="left">
+
+<p><img align="left" src="assets/perfume-store.svg" width="52" alt="FWXplus Perfume Store logo"><b><a href="https://fwx-template-perfume.vercel.app/">Perfume Store</a></b><br>A shop website we set up for perfume sellers, shown here with a sample shop. Orders go to WhatsApp or email.</p>
+<br clear="left">
+
+Our client work and the rest of our products are on [fwxplus.com](https://fwxplus.com/ventures).
+
+### Work with us
+
+Tell us what you want to build at [info@fwxplus.com](mailto:info@fwxplus.com), or [ask for a demo](https://fwxplus.com/request-demo).
+
+<br>
+
+<a href="https://fwxplus.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fwxplus-powered-by-light.svg"><img src="assets/fwxplus-powered-by.svg" alt="Powered by FWXplus" height="24"></picture></a>
