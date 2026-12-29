@@ -1,6 +1,8 @@
 <a href="https://fwxplus.com"><img src="assets/banner.svg" alt="Isaac Offei Asante, founder of FWXplus. We plan, design and build apps and websites." width="100%"></a>
 
-I'm Isaac, the founder of [FWXplus](https://fwxplus.com). We build websites, online shops, booking systems and apps for people and businesses in Ghana and the UAE.
+I'm **Isaac Offei Asante**, Founder & CEO of [FWXplus (Frameworks x+)](https://fwxplus.com), based in the United Arab Emirates. We build websites, online shops, booking systems and apps for people and businesses in Ghana, the UAE and beyond. I also work at EMX as a Warehouse Associate.
+
+[LinkedIn](https://www.linkedin.com/in/isaac-offei-asante/) · [fwxplus.com](https://fwxplus.com) · [Start a project](https://fwxplus.com/start)
 
 ### Open one and try it
 
